@@ -35,7 +35,7 @@ yoctofetcher = "yocto_fetcher.__main__:main"
 dev = [
     "pylint == 4.1.5",
     "pytest == 9.2.0",
-    "ruff == 0.17.7",
+    "ruff == 0.17.8",
     "pyrefly==1.5.3"
 ]
 
